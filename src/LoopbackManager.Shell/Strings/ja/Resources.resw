@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>ループバックマネージャー</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>アプリのローカルネットワーク ループバック除外を管理します。</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>アプリの読み込みに失敗しました</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>ネットワーク分離設定へのアクセスが拒否されました。管理者アカウントを使用し、セキュリティソフトや組織のポリシーが Windows ファイアウォール API をブロックしていないか確認してから再試行してください。</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>エラー詳細</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>Windows ファイアウォール サービスを利用できません。「サービス」で Base Filtering Engine と Windows Defender Firewall が実行中か確認してください。セキュリティソフトやポリシーで無効化されている場合は設定を復元して再試行してください。</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>Windows から無効な AppContainer または SID 設定データが返されました。Windows を再起動してシステム更新プログラムをインストールしてください。解決しない場合は DISM と SFC でシステムコンポーネントを修復してください。</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>必要な Windows ネットワーク分離コンポーネントが不足しているか互換性がありません。システム更新プログラムをインストール後、管理者として「DISM /Online /Cleanup-Image /RestoreHealth」と「sfc /scannow」を実行し、Windows を再起動してください。</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>アプリ一覧を読み込むためのメモリが不足しています。他のアプリを閉じるか Windows を再起動してから再試行してください。</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>まず再試行してください。解決しない場合は Windows を再起動し、Base Filtering Engine と Windows Defender Firewall が実行中か確認してください。問題を報告する際は以下のエラー詳細を添付してください。</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>現在の Windows 環境ではネットワーク分離 API がサポートされていません。システム更新プログラムをインストールし、軽量版などのカスタム環境では Windows ファイアウォール コンポーネントを復元してください。</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>読み込み中…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>アプリが見つかりません</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>一致するアプリがありません</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>作業フォルダーを開く</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>Windows が AppContainer を一括列挙できなかったため、パッケージごとの互換列挙を使用しています。読み取り可能なすべてのアプリを表示しています。</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>Windows が AppContainer を一括列挙できなかったため、パッケージごとの互換列挙を使用しています。読み取りできない {0} 件のパッケージをスキップしました。</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>{0} 件のアプリ項目が無効なメタデータを返したためスキップしました。その他のアプリはすべて表示されています。</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>一部のアプリを読み込めませんでした</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>保存しました</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>変更を保存できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>変更を保存できませんでした</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>保存中…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>アプリを検索</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+</root>

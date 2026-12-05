@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Pengelola Loopback</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Kelola pengecualian loopback jaringan lokal untuk aplikasi.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Gagal memuat aplikasi</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>Windows menolak akses ke konfigurasi isolasi jaringan. Gunakan akun administrator dan periksa apakah perangkat lunak keamanan atau kebijakan organisasi memblokir API Windows Firewall, lalu coba lagi.</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>Detail kesalahan</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>Layanan Windows Firewall tidak tersedia. Di Services, pastikan Base Filtering Engine dan Windows Defender Firewall sedang berjalan. Jika dinonaktifkan oleh perangkat lunak keamanan atau kebijakan, pulihkan pengaturan tersebut lalu coba lagi.</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>Windows mengembalikan data konfigurasi AppContainer atau SID yang tidak valid. Mulai ulang Windows dan instal pembaruan sistem. Jika masih gagal, perbaiki komponen Windows dengan DISM dan SFC.</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>Komponen isolasi jaringan Windows yang diperlukan hilang atau tidak kompatibel. Instal pembaruan sistem, lalu jalankan “DISM /Online /Cleanup-Image /RestoreHealth” dan “sfc /scannow” sebagai administrator, kemudian mulai ulang Windows.</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>Memori Windows tidak cukup untuk membaca daftar aplikasi. Tutup beberapa aplikasi atau mulai ulang Windows, lalu coba lagi.</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>Coba lagi terlebih dahulu. Jika masih gagal, mulai ulang Windows dan pastikan Base Filtering Engine serta Windows Defender Firewall berjalan. Sertakan detail kesalahan di bawah saat melaporkan masalah.</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>Lingkungan Windows ini tidak mendukung API isolasi jaringan. Instal pembaruan sistem; pada instalasi Windows yang dimodifikasi atau dipangkas, pulihkan komponen Windows Firewall.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Memuat…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>Aplikasi tidak ditemukan</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Tidak ada aplikasi yang cocok</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>Buka direktori kerja</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>Windows tidak dapat mengenumerasi AppContainer secara massal, sehingga digunakan enumerasi kompatibel per paket. Semua aplikasi yang dapat dibaca ditampilkan.</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>Windows tidak dapat mengenumerasi AppContainer secara massal, sehingga digunakan enumerasi kompatibel per paket. {0} paket yang tidak dapat dibaca dilewati.</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>{0} entri aplikasi mengembalikan metadata yang tidak valid dan dilewati. Semua aplikasi lainnya ditampilkan.</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>Sebagian aplikasi tidak dapat dimuat</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Muat ulang</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Atur ulang</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Coba lagi</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Simpan</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Tersimpan</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>Perubahan Anda tidak dapat disimpan. Silakan coba lagi.</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>Tidak dapat menyimpan perubahan</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Menyimpan…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Cari aplikasi</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Pilih semua</value>
+  </data>
+</root>

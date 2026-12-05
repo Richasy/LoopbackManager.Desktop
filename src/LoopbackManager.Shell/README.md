@@ -1,37 +1,37 @@
 # LoopbackManager.Shell
 
-Sprout 绘制的网络回环管理器，使用 Direct2D/DirectComposition，不依赖 WinUI。
-Windows App SDK Foundation 仅提供 `Microsoft.Windows.Storage.ApplicationData` 设置存储。
+Native Windows loopback exemption manager built with [Sprout](https://github.com/Richasy/Sprout) (`0.1.0-rodel.139.1.gabef6ea2f59c` in `Directory.Build.props`) on Direct2D/DirectComposition, with no WinUI dependency. `Microsoft.WindowsAppSDK.Foundation` is included only for non-UI `Microsoft.Windows.Storage.ApplicationData` settings storage.
 
-## 开发
+## Development
 
-安装 .NET 10 SDK，并在用户级 NuGet 配置中为 `sprout` Azure 源配置读取凭据；不要把凭据写入仓库。
-仓库的 `global.json` 选择已安装的稳定 .NET 10 SDK。
+Install the .NET 11 SDK (pinned in `global.json`) and configure user-level NuGet read credentials for the `sprout` Azure Artifacts feed defined in `nuget.config` — never store credentials in the repository.
 
 ```powershell
-dotnet run --project src/LoopbackManager.Shell -p:SproutRunPackaged=false
-dotnet test LoopbackManager.sln
+dotnet run --project src\LoopbackManager.Shell -p:SproutRunPackaged=false
+dotnet test --solution LoopbackManager.sln
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\check-style.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\check-localization.ps1
 ```
 
-Debug 使用原有 `Richasy/LoopbackManager` 的 `v1` 非打包设置容器。Release 使用包身份的设置容器；
-发布版应从 MSIX 启动。窗口跟随系统主题并记住位置。
+Package identity is detected at runtime via `Sprout.PackageIdentity.IsPackaged`, preserving the `v1` settings container (`Richasy`/`LoopbackManager` when unpackaged) and the `WindowPlacement` key. The window follows the system theme, remembers its placement, and adapts live to the 15 supported UI languages (`zh-CN`, `zh-Hant`, `en-US`, `ja`, `ko`, `de`, `fr`, `es`, `pt-BR`, `ru`, `it`, `pl`, `tr`, `id`, `ar`, including right-to-left layout for Arabic). Pass `--language <code>` (for example `--language=ar`) to override the startup language.
 
-## 发布
+## Publishing
 
 ```powershell
-dotnet publish src/LoopbackManager.Shell -c Release -r win-x64
+dotnet publish src\LoopbackManager.Shell -c Release -r win-x64
 ```
 
-需要 Windows NativeAOT C++ 工具链和 Windows SDK。发布目录包含本机可执行文件、所需非 UI
-Windows App SDK 文件、签名 MSIX 和证书。打包不执行安装，也不改变网络回环设置。
-保留 `Package.appxmanifest` 中的应用身份；签名凭据由本机环境提供。
+Publishing requires the Windows NativeAOT C++ toolchain (`vcvars64`) and Windows SDK. Keep the identity in `Package.appxmanifest` (`Richasy.LoopbackManager` / `CN=Richasy`); signing credentials are provided by the local environment. Store and multi-RID MSIX packaging runs in Windows PowerShell (`powershell.exe`) with `Platform` and `PlatformTarget` cleared.
 
-## 代码入口
+## Entry Points
 
-- `Program.cs`：Direct2D、单实例和共享 store 注册。
-- `App.cs`：窗口、位置持久化和首次加载。
-- `AppRoot.cs` / `Controls/`：声明式界面、虚拟化应用列表与状态提示。
-- `Data/AppStore.cs`：加载、过滤、保存快照与并发规则。
-- `Data/LoopbackService.cs`：FirewallAPI / WinRT 边界、隐藏 SID 保留与写后校验。
+- `Program.cs` — Direct2D backend, single-instance host, and shared `AppStore` registration.
+- `App.cs` — Window creation, system theme synchronization, placement persistence, and startup load.
+- `AppRoot.cs` / `Views/` — Declarative Sprout UI, always-mounted virtualized app list, composable list state views, and status banners.
+- `State/` — Reactive stores (`AppStore`, `AppItemStore`) and load error presentation (`LoadError`) for inventory loading, filtering, concurrency guards, and snapshot commits.
+- `Loopback/` — NativeAOT-safe FirewallAPI / `PackageManager` boundary and hidden SID preservation.
+- `Platform/` — Runtime-aware `ApplicationData` `v1` container access and shell folder launch helpers.
 
-详见仓库的 [代码风格](../../docs/code-style.md) 和 [Sprout 迁移审查](../../docs/sprout-upgrade-review.md)。
+## Standards
+
+See [AGENTS.md](../../AGENTS.md) for engineering invariants and [tests/GUIDELINES.md](../../tests/GUIDELINES.md) for test design guidelines.

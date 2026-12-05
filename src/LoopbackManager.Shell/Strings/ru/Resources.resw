@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Менеджер локальной петли</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Управление исключениями локальной сетевой петли для приложений.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Не удалось загрузить приложения</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>Windows запретила доступ к конфигурации сетевой изоляции. Используйте учётную запись администратора, проверьте, не блокируют ли защитное ПО или политики организации API брандмауэра Windows, и повторите попытку.</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>Сведения об ошибке</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>Служба брандмауэра Windows недоступна. В «Службах» убедитесь, что Base Filtering Engine и Windows Defender Firewall запущены. Если они отключены защитным ПО или политикой организации, восстановите настройки и повторите попытку.</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>Windows вернула недопустимые данные конфигурации AppContainer или SID. Перезагрузите Windows и установите обновления системы. Если ошибка сохраняется, восстановите компоненты Windows с помощью DISM и SFC.</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>Отсутствует или несовместим требуемый компонент сетевой изоляции Windows. Установите обновления системы, выполните «DISM /Online /Cleanup-Image /RestoreHealth» и «sfc /scannow» от имени администратора и перезагрузите Windows.</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>Windows не хватает памяти для чтения списка приложений. Закройте часть приложений или перезагрузите Windows, затем повторите попытку.</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>Сначала повторите попытку. Если ошибка сохраняется, перезагрузите Windows и убедитесь, что Base Filtering Engine и Windows Defender Firewall работают. Приложите сведения об ошибке ниже при обращении.</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>Текущая среда Windows не поддерживает API сетевой изоляции. Установите обновления системы; в модифицированной или урезанной сборке Windows восстановите компоненты брандмауэра Windows.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Загрузка…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>Приложения не найдены</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Подходящие приложения не найдены</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>Открыть рабочий каталог</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>Windows не смогла перечислить AppContainer пакетно, поэтому используется совместимое перечисление по пакетам. Показаны все доступные для чтения приложения.</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>Windows не смогла перечислить AppContainer пакетно, поэтому используется совместимое перечисление по пакетам. Пропущено нечитаемых пакетов: {0}.</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>Записи приложений ({0}) вернули недопустимые метаданные и были пропущены. Все остальные приложения отображаются.</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>Некоторые приложения не удалось загрузить</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Обновить</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Сбросить</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Повторить</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Сохранено</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>Не удалось сохранить изменения. Повторите попытку.</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>Не удалось сохранить изменения</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Сохранение…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Поиск приложений</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Выбрать все</value>
+  </data>
+</root>

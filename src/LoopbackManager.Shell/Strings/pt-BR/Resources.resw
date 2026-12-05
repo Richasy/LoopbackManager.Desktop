@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Gerenciador de Loopback</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Gerencie exceções de loopback de rede local para aplicativos.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Falha ao carregar aplicativos</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>O Windows negou acesso à configuração de isolamento de rede. Use uma conta de administrador, verifique se algum software de segurança ou política da organização bloqueia a API do Firewall do Windows e tente novamente.</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>Detalhes do erro</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>O serviço Firewall do Windows está indisponível. Em Serviços, verifique se Base Filtering Engine e Windows Defender Firewall estão em execução. Se algum software de segurança ou política os desativou, restaure essas configurações e tente novamente.</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>O Windows retornou dados inválidos de configuração de AppContainer ou SID. Reinicie o Windows e instale as atualizações do sistema. Se ainda falhar, repare os componentes do Windows com DISM e SFC.</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>Um componente necessário de isolamento de rede do Windows está ausente ou incompatível. Instale as atualizações do sistema, execute “DISM /Online /Cleanup-Image /RestoreHealth” e “sfc /scannow” como administrador e reinicie o Windows.</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>O Windows não tem memória suficiente para ler a lista de aplicativos. Feche alguns aplicativos ou reinicie o Windows e tente novamente.</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>Tente novamente primeiro. Se o erro persistir, reinicie o Windows e verifique se Base Filtering Engine e Windows Defender Firewall estão em execução. Inclua os detalhes do erro abaixo ao relatar o problema.</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>Este ambiente Windows não oferece suporte à API de isolamento de rede. Instale as atualizações do sistema; em uma instalação personalizada ou reduzida do Windows, restaure os componentes do Firewall do Windows.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Carregando…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>Nenhum aplicativo encontrado</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Nenhum aplicativo correspondente</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>Abrir diretório de trabalho</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>O Windows não conseguiu enumerar os AppContainers em lote, portanto está sendo usada a enumeração compatível por pacote. Todos os aplicativos legíveis são exibidos.</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>O Windows não conseguiu enumerar os AppContainers em lote, portanto está sendo usada a enumeração compatível por pacote. {0} pacote(s) ilegível(is) foram ignorados.</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>{0} entrada(s) de aplicativo retornaram metadados inválidos e foram ignoradas. Todos os outros aplicativos são exibidos.</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>Alguns aplicativos não puderam ser carregados</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Atualizar</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Redefinir</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Tentar novamente</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Salvar</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Salvo</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>Não foi possível salvar suas alterações. Tente novamente.</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>Não foi possível salvar as alterações</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Salvando…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Pesquisar aplicativos</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Selecionar tudo</value>
+  </data>
+</root>

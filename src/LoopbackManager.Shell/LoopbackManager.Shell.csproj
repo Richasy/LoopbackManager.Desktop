@@ -3,10 +3,7 @@
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <!-- OS WinRT APIs and the Windows 10 2004 minimum supported by Sprout. -->
-    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
-    <Nullable>enable</Nullable>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <LangVersion>preview</LangVersion>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 
     <!-- Sprout also uses the embedded executable icon for the window and taskbar. -->
@@ -15,15 +12,18 @@
     <!-- Publishing compiles native code and packages the same output as MSIX. -->
     <PublishAot>true</PublishAot>
     <SproutPackageFormat>Msix</SproutPackageFormat>
-    <SproutAppxVersion>2.2609.6.0</SproutAppxVersion>
+    <SproutAppxVersion>2.2609.7.0</SproutAppxVersion>
 
-    <!-- Bundle the non-UI runtime used by ApplicationData; Debug runs unpackaged, Release uses package identity. -->
+    <!-- Bundle the non-UI runtime used by ApplicationData; package identity is detected at runtime. -->
     <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
     <!-- An explicit publish RID overrides the host architecture used for development. -->
     <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">$(NETCoreSdkRuntimeIdentifier)</RuntimeIdentifier>
     <SproutDefaultLanguage>en-US</SproutDefaultLanguage>
-    <SproutVersion>0.1.0-rodel.105.1.g5af5aae144af</SproutVersion>
   </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="LoopbackManager.Shell.Tests" />
+  </ItemGroup>
 
   <ItemGroup>
     <Compile Remove="Assets\Logo\**" />
@@ -52,7 +52,7 @@
     <PackageReference Include="Sprout.Backend.D2D" Version="$(SproutVersion)" />
 
     <PackageReference Include="Sprout.FluentIcon" Version="$(SproutVersion)" />
-    <PackageReference Include="Sprout.Packaging" Version="$(SproutVersion)" />
+    <PackageReference Include="Sprout.Packaging" Version="$(SproutVersion)" PrivateAssets="all" />
   </ItemGroup>
 
 </Project>

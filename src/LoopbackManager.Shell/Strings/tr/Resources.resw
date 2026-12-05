@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Geri Döngü Yöneticisi</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Uygulamalar için yerel ağ geri döngü istisnalarını yönetin.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Uygulamalar yüklenemedi</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>Windows ağ yalıtımı yapılandırmasına erişimi reddetti. Yönetici hesabı kullanın, güvenlik yazılımının veya kuruluş ilkesinin Windows Güvenlik Duvarı API’sini engellemediğini doğrulayın ve yeniden deneyin.</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>Hata ayrıntıları</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>Windows Güvenlik Duvarı hizmeti kullanılamıyor. Hizmetler’de Base Filtering Engine ve Windows Defender Firewall hizmetlerinin çalıştığından emin olun. Güvenlik yazılımı veya ilke tarafından devre dışı bırakıldıysa ayarları geri yükleyip yeniden deneyin.</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>Windows geçersiz AppContainer veya SID yapılandırma verisi döndürdü. Windows’u yeniden başlatın ve sistem güncellemelerini yükleyin. Sorun sürerse Windows bileşenlerini DISM ve SFC ile onarın.</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>Gerekli bir Windows ağ yalıtımı bileşeni eksik veya uyumsuz. Sistem güncellemelerini yükleyin, ardından yönetici olarak “DISM /Online /Cleanup-Image /RestoreHealth” ve “sfc /scannow” komutlarını çalıştırıp Windows’u yeniden başlatın.</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>Windows’ta uygulama listesini okumak için yeterli bellek yok. Bazı uygulamaları kapatın veya Windows’u yeniden başlatın, ardından yeniden deneyin.</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>Önce yeniden deneyin. Sorun sürerse Windows’u yeniden başlatın ve Base Filtering Engine ile Windows Defender Firewall hizmetlerinin çalıştığından emin olun. Sorunu bildirirken aşağıdaki hata ayrıntılarını ekleyin.</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>Bu Windows ortamı ağ yalıtımı API’sini desteklemiyor. Sistem güncellemelerini yükleyin; özelleştirilmiş veya sadeleştirilmiş bir Windows kurulumunda Windows Güvenlik Duvarı bileşenlerini geri yükleyin.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Yükleniyor…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>Uygulama bulunamadı</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Eşleşen uygulama yok</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>Çalışma klasörünü aç</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>Windows, AppContainer öğelerini toplu olarak listeleyemediğinden uyumlu paket bazlı listeleme kullanılıyor. Okunabilen tüm uygulamalar gösteriliyor.</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>Windows, AppContainer öğelerini toplu olarak listeleyemediğinden uyumlu paket bazlı listeleme kullanılıyor. Okunamayan {0} paket atlandı.</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>{0} uygulama girdisi geçersiz meta veri döndürdüğü için atlandı. Diğer tüm uygulamalar gösteriliyor.</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>Bazı uygulamalar yüklenemedi</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Sıfırla</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Yeniden dene</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Kaydedildi</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>Değişiklikleriniz kaydedilemedi. Lütfen tekrar deneyin.</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>Değişiklikler kaydedilemedi</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Kaydediliyor…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Uygulama ara</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+</root>
