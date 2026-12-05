@@ -34,11 +34,8 @@ public sealed class App : Application
             FlowDirection = AppLanguages.GetFlowDirection(initialLanguage),
         });
         _window.Language = initialLanguage;
-
-        _window.ActualThemeChanged += (_, _) => SyncBackground();
         _window.Closing += OnClosing;
         SystemLanguageChanged += OnSystemLanguageChanged;
-        SyncBackground();
 
         var store = Services.GetRequiredService<AppStore>();
         _window.SetContent(new AppRoot(store, FolderLauncher.Open));
@@ -61,6 +58,4 @@ public sealed class App : Application
         SystemLanguageChanged -= OnSystemLanguageChanged;
         SettingsToolkit.WriteLocalSetting(WindowPlacementSetting, _window.SavePlacement().Serialize());
     }
-
-    private void SyncBackground() => _window.Background = _window.Theme.Colors.SolidBackgroundFillColorBase;
 }
