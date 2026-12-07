@@ -4,7 +4,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>preview</LangVersion>
     <Deterministic>true</Deterministic>
-    <SproutVersion Condition="'$(SproutVersion)' == ''">0.1.0-rodel.145.1.g89a2dfe093b8</SproutVersion>
+    <SproutVersion Condition="'$(SproutVersion)' == ''">0.1.0-rodel.147.1.ge73c07bc0f9b</SproutVersion>
   </PropertyGroup>
 
   <ItemGroup>
