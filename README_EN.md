@@ -32,7 +32,7 @@ You may be unfamiliar with the local network loopback, but you may be more famil
 Many network proxies listen on a local port. Some applications may still fail to connect even when a system proxy is
 configured because they have not been granted a local-network loopback exemption.
 
-**Especially for UWP applications, the default is to turn off network loopback**。
+**Especially for UWP applications, the default is to turn off network loopback**.
 
 Open this tool, select the applications that need local-network loopback, and click **Save**. Those applications can
 then access locally hosted proxy services.

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Menedżer pętli zwrotnej</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Zarządzaj wyjątkami pętli zwrotnej sieci lokalnej dla aplikacji.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Nie udało się wczytać aplikacji</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>System Windows odmówił dostępu do konfiguracji izolacji sieci. Użyj konta administratora i sprawdź, czy oprogramowanie zabezpieczające lub zasady organizacji nie blokują interfejsu API Zapory systemu Windows, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>Szczegóły błędu</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>Usługa Zapora systemu Windows jest niedostępna. W Usługach upewnij się, że Base Filtering Engine i Windows Defender Firewall są uruchomione. Jeśli zostały wyłączone przez oprogramowanie zabezpieczające lub zasady, przywróć te ustawienia i spróbuj ponownie.</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>System Windows zwrócił nieprawidłowe dane konfiguracji AppContainer lub SID. Uruchom ponownie system Windows i zainstaluj aktualizacje systemowe. Jeśli błąd nadal występuje, napraw składniki systemu za pomocą DISM i SFC.</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>Brakuje wymaganego składnika izolacji sieci systemu Windows lub jest on niezgodny. Zainstaluj aktualizacje systemu, uruchom jako administrator polecenia „DISM /Online /Cleanup-Image /RestoreHealth” i „sfc /scannow”, a następnie uruchom ponownie system Windows.</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>System Windows nie ma wystarczającej ilości pamięci, aby odczytać listę aplikacji. Zamknij część aplikacji lub uruchom ponownie system Windows, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>Najpierw spróbuj ponownie. Jeśli problem nadal występuje, uruchom ponownie system Windows i sprawdź, czy działają usługi Base Filtering Engine oraz Windows Defender Firewall. Zgłaszając problem, dołącz poniższe szczegóły błędu.</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>To środowisko systemu Windows nie obsługuje interfejsu API izolacji sieci. Zainstaluj aktualizacje systemu; w zmodyfikowanej lub okrojonej instalacji Windows przywróć składniki Zapory systemu Windows.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Wczytywanie…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>Nie znaleziono aplikacji</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Brak pasujących aplikacji</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>Otwórz katalog roboczy</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>System Windows nie mógł zbiorczo wyliczyć kontenerów AppContainer, więc używane jest zgodne wyliczanie dla poszczególnych pakietów. Wyświetlane są wszystkie możliwe do odczytania aplikacje.</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>System Windows nie mógł zbiorczo wyliczyć kontenerów AppContainer, więc używane jest zgodne wyliczanie dla poszczególnych pakietów. Pominięto nieczytelne pakiety: {0}.</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>Liczba wpisów aplikacji z nieprawidłowymi metadanymi, które pominięto: {0}. Wszystkie pozostałe aplikacje są wyświetlane.</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>Niektórych aplikacji nie udało się wczytać</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Odśwież</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Resetuj</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Ponów</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Zapisz</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Zapisano</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>Nie udało się zapisać zmian. Spróbuj ponownie.</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>Nie można zapisać zmian</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Zapisywanie…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Szukaj aplikacji</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Zaznacz wszystko</value>
+  </data>
+</root>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>Gestionnaire de bouclage</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Gérer les exemptions de bouclage réseau local pour les applications.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Échec du chargement des applications</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>Windows a refusé l’accès à la configuration d’isolation réseau. Utilisez un compte administrateur et vérifiez qu’aucun logiciel de sécurité ni aucune stratégie d’organisation ne bloque l’API du Pare-feu Windows, puis réessayez.</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>Détails de l’erreur</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>Le service Pare-feu Windows est indisponible. Dans Services, vérifiez que Base Filtering Engine et Windows Defender Firewall sont démarrés. Si un logiciel de sécurité ou une stratégie les a désactivés, rétablissez ces paramètres puis réessayez.</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>Windows a renvoyé des données de configuration AppContainer ou SID non valides. Redémarrez Windows et installez les mises à jour système. Si l’erreur persiste, réparez les composants Windows avec DISM et SFC.</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>Un composant Windows requis pour l’isolation réseau est manquant ou incompatible. Installez les mises à jour système, puis exécutez « DISM /Online /Cleanup-Image /RestoreHealth » et « sfc /scannow » en tant qu’administrateur et redémarrez Windows.</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>Windows ne dispose pas d’assez de mémoire pour lire la liste des applications. Fermez quelques applications ou redémarrez Windows, puis réessayez.</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>Réessayez d’abord. Si le problème persiste, redémarrez Windows et vérifiez que Base Filtering Engine et Windows Defender Firewall fonctionnent. Joignez les détails de l’erreur ci-dessous si vous signalez le problème.</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>Cet environnement Windows ne prend pas en charge l’API d’isolation réseau. Installez les mises à jour système ; sur une installation Windows personnalisée ou allégée, restaurez les composants du Pare-feu Windows.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Chargement…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>Aucune application trouvée</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Aucune application correspondante</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>Ouvrir le dossier de travail</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>Windows n’a pas pu énumérer les AppContainers en bloc ; l’énumération compatible par package est donc utilisée. Toutes les applications lisibles sont affichées.</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>Windows n’a pas pu énumérer les AppContainers en bloc ; l’énumération compatible par package est donc utilisée. {0} package(s) illisible(s) ont été ignorés.</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>{0} entrée(s) d’application ont renvoyé des métadonnées non valides et ont été ignorées. Toutes les autres applications sont affichées.</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>Certaines applications n’ont pas pu être chargées</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Actualiser</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Réinitialiser</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Réessayer</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Enregistré</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>Impossible d’enregistrer vos modifications. Veuillez réessayer.</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>Impossible d’enregistrer les modifications</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Enregistrement…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Rechercher des applications</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Tout sélectionner</value>
+  </data>
+</root>

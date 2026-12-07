@@ -1,4 +1,8 @@
-﻿using LoopbackManager.Shell;
+﻿// Copyright (c) Richasy. All rights reserved.
+
+using LoopbackManager.Shell;
+using LoopbackManager.Shell.Loopback;
+using LoopbackManager.Shell.State;
 using Sprout;
 using Sprout.Backend.D2D;
 

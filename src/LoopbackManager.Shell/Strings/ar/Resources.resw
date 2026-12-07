@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve">
+    <value>مدير الاسترجاع المحلي</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>إدارة استثناءات الاسترجاع للشبكة المحلية للتطبيقات.</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>فشل تحميل التطبيقات</value>
+  </data>
+  <data name="LoadErrorAccessDeniedHelp" xml:space="preserve">
+    <value>رفض نظام Windows الوصول إلى إعدادات عزل الشبكة. استخدم حساب مسؤول وتأكد من أن برامج الحماية أو سياسة المؤسسة لا تحظر واجهة جدار حماية Windows، ثم أعد المحاولة.</value>
+  </data>
+  <data name="LoadErrorDetails" xml:space="preserve">
+    <value>تفاصيل الخطأ</value>
+  </data>
+  <data name="LoadErrorFirewallServiceHelp" xml:space="preserve">
+    <value>خدمة جدار حماية Windows غير متوفرة. في «الخدمات»، تأكد من تشغيل Base Filtering Engine وWindows Defender Firewall. إذا قامت برامج الحماية أو سياسة المؤسسة بتعطيلهما، فاستعد الإعدادات ثم أعد المحاولة.</value>
+  </data>
+  <data name="LoadErrorInvalidConfigurationHelp" xml:space="preserve">
+    <value>أرجع Windows بيانات غير صالحة لإعدادات AppContainer أو SID. أعد تشغيل Windows وثبّت تحديثات النظام. إذا استمر الفشل، فأصلح مكونات Windows باستخدام DISM وSFC.</value>
+  </data>
+  <data name="LoadErrorMissingComponentHelp" xml:space="preserve">
+    <value>هناك مكون مطلوب لعزل الشبكة في Windows مفقود أو غير متوافق. ثبّت تحديثات النظام، ثم شغّل “DISM /Online /Cleanup-Image /RestoreHealth” و“sfc /scannow” كمسؤول وأعد تشغيل Windows.</value>
+  </data>
+  <data name="LoadErrorResourceExhaustedHelp" xml:space="preserve">
+    <value>لا تتوفر ذاكرة كافية في Windows لقراءة قائمة التطبيقات. أغلق بعض التطبيقات أو أعد تشغيل Windows، ثم أعد المحاولة.</value>
+  </data>
+  <data name="LoadErrorUnknownHelp" xml:space="preserve">
+    <value>أعد المحاولة أولاً. إذا استمر الفشل، فأعد تشغيل Windows وتأكد من تشغيل Base Filtering Engine وWindows Defender Firewall. أرفق تفاصيل الخطأ أدناه عند الإبلاغ عن المشكلة.</value>
+  </data>
+  <data name="LoadErrorUnsupportedSystemHelp" xml:space="preserve">
+    <value>بيئة Windows الحالية لا تدعم واجهة عزل الشبكة. ثبّت تحديثات النظام؛ وفي النسخ المخصصة أو المخففة من Windows، أعد تثبيت مكونات جدار حماية Windows.</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>جارٍ التحميل…</value>
+  </data>
+  <data name="NoApps" xml:space="preserve">
+    <value>لم يتم العثور على تطبيقات</value>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>لا توجد تطبيقات مطابقة</value>
+  </data>
+  <data name="OpenWorkDirectory" xml:space="preserve">
+    <value>فتح مجلد العمل</value>
+  </data>
+  <data name="PartialLoadFallbackMessage" xml:space="preserve">
+    <value>تعذر على Windows تعداد حاويات AppContainer دفعة واحدة، لذا يتم استخدام التعداد المتوافق لكل حزمة. يتم عرض جميع التطبيقات القابلة للقراءة.</value>
+  </data>
+  <data name="PartialLoadFallbackSkippedMessage" xml:space="preserve">
+    <value>تعذر على Windows تعداد حاويات AppContainer دفعة واحدة، لذا يتم استخدام التعداد المتوافق لكل حزمة. تم تخطي {0} من الحزم غير القابلة للقراءة.</value>
+  </data>
+  <data name="PartialLoadSkippedMessage" xml:space="preserve">
+    <value>أرجعت {0} من إدخالات التطبيقات بيانات وصفية غير صالحة وتم تخطيها. يتم عرض جميع التطبيقات الأخرى.</value>
+  </data>
+  <data name="PartialLoadTitle" xml:space="preserve">
+    <value>تعذر تحميل بعض التطبيقات</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>إعادة تعيين</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>إعادة المحاولة</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>تم الحفظ</value>
+  </data>
+  <data name="SaveFailedMessage" xml:space="preserve">
+    <value>تعذر حفظ تغييراتك. يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>تعذر حفظ التغييرات</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>جارٍ الحفظ…</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>البحث في التطبيقات</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>تحديد الكل</value>
+  </data>
+</root>
