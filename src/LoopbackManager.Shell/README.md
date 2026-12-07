@@ -1,6 +1,6 @@
 # LoopbackManager.Shell
 
-Native Windows loopback exemption manager built with [Sprout](https://github.com/Richasy/Sprout) (`0.1.0-rodel.140.1.gb6d163eb88fc` in `Directory.Build.props`) on Direct2D/DirectComposition, with no WinUI dependency. `Microsoft.WindowsAppSDK.Foundation` is included only for non-UI `Microsoft.Windows.Storage.ApplicationData` settings storage.
+Native Windows loopback exemption manager built with [Sprout](https://github.com/Richasy/Sprout) (`0.1.0-rodel.145.1.g89a2dfe093b8` in `Directory.Build.props`) on Direct2D/DirectComposition, with no WinUI dependency. `Microsoft.WindowsAppSDK.Foundation` is included only for non-UI `Microsoft.Windows.Storage.ApplicationData` settings storage.
 
 ## Development
 
