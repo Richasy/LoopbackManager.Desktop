@@ -12,7 +12,7 @@
     <!-- Publishing compiles native code and packages the same output as MSIX. -->
     <PublishAot>true</PublishAot>
     <SproutPackageFormat>Msix</SproutPackageFormat>
-    <SproutAppxVersion>2.2612.1.0</SproutAppxVersion>
+    <SproutAppxVersion>2.2612.2.0</SproutAppxVersion>
 
     <!-- Bundle the non-UI runtime used by ApplicationData; package identity is detected at runtime. -->
     <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
