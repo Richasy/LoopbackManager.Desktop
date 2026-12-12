@@ -53,14 +53,14 @@ public sealed partial class AppCard : Control
                     Text(_item.DisplayName)
                         .FlowDirection(FlowDirection.DetectFromContent)
                         .Trim(TextTrimming.CharacterEllipsis)
-                        .TooltipWhenTrimmed()
+                        .ToolTipWhenTrimmed()
                         .HAlign(HorizontalAlignment.Left),
                     Text(_item.PackageFullName)
                         .FlowDirection(FlowDirection.LeftToRight)
                         .FontSize(12f)
                         .Foreground(Brush.Theme(ThemeColorToken.TextFillColorSecondary))
                         .Trim(TextTrimming.CharacterEllipsis)
-                        .TooltipWhenTrimmed()
+                        .ToolTipWhenTrimmed()
                         .HAlign(HorizontalAlignment.Left),
                 ])
                     .Spacing(2f),

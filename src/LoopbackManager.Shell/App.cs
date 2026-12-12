@@ -3,6 +3,7 @@
 using LoopbackManager.Shell.Platform;
 using LoopbackManager.Shell.State;
 using Sprout;
+using Sprout.Hosting;
 
 namespace LoopbackManager.Shell;
 
