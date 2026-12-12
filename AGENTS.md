@@ -2,6 +2,8 @@
 
 This document is the single canonical engineering standard for `LoopbackManager.Desktop`. Keep it concise, accurate, and free of historical logs or speculative rules.
 
+> Follow `eng-core` for workflow/review/worktree gates and `rodel-ui-craft` for Sprout desktop UI craft; project-specific invariants below stay authoritative.
+
 ## Stack & Toolchain
 
 - **Runtime & SDK**: .NET 11 (`net11.0-windows10.0.19041.0`), pinned in `global.json` with Microsoft.Testing.Platform as the test runner.
@@ -64,4 +66,5 @@ Keep **one** service interface (`ILoopbackService`). Do not introduce parallel f
 - Never mutate host Windows loopback configuration during automated or manual tests — test write paths against `ILoopbackService` fakes.
 - Run interactive UI and packaged MSIX verification inside the Hyper-V VM using `sprout-devtools`; never disturb the host desktop.
 - Store and multi-RID MSIX packaging must run in Windows PowerShell (`powershell.exe`) after `vcvars64` with `Platform` and `PlatformTarget` environment variables cleared.
-- Develop on feature branches; do not merge to `main` until user behavior review is complete.
+- Prose-only doc edits require diff review and `git diff --check` (no builds or tests).
+- Develop on feature branches/worktrees (keep primary `main` clean); do not merge to `main` until user behavior review is complete.
